@@ -1,18 +1,18 @@
 # Excel Sales Analysis Dashboard
 
-## Project Overview
+## 📌 Project Overview
 
 This project demonstrates how Microsoft Excel can be used to analyze sales data and build an interactive dashboard for business reporting.
 
 The analysis combines data from multiple related tables using lookup functions, calculated fields, Pivot Tables, Pivot Charts, and interactive filters to answer key business questions.
 
 The project simulates a typical sales reporting task performed by a Junior Data Analyst.
----
-## Dashboard Preview 
+
+## 📌 Dashboard Preview 
 
 ![Dashboard](screenshots/dashboard.png)
 
-## Dataset
+## 📌 Dataset
 
 This project uses a synthetic sales dataset generated with AI for educational and portfolio purposes.
 
@@ -48,9 +48,8 @@ It consists of three related tables:
 | Category |
 | Unit Price |
 
----
 
-## Data Model
+## 📌 Data Model
 The tables are connected through Customer ID and Product ID, creating a simple relational data model similar to those commonly used in sales reporting systems.
 ```
 Customers
@@ -63,7 +62,7 @@ Orders
 ▼
 Products
 ```
-## Data Quality Checks
+## 📌 Data Quality Checks
 
 Before starting the analysis, the dataset was validated to ensure consistency and correctness.
 
@@ -87,7 +86,7 @@ Before starting the analysis, the dataset was validated to ensure consistency an
 | Customers | 50 |
 | Products | 30 |
 
-## Data Preparation
+## 📌 Data Preparation
 
 A single analysis table was created by enriching the **Orders** table with related information from the **Customers** and **Products** tables.
 
@@ -99,7 +98,7 @@ The following steps were performed:
 
 The resulting analysis table served as the data source for Pivot Tables, charts, and the interactive dashboard.
 
-## Project Goals
+## 📌 Project Goals
 
 The main objectives of this project were:
 
@@ -107,7 +106,7 @@ The main objectives of this project were:
 - Analyze sales performance using Microsoft Excel.
 - Build an interactive dashboard for business reporting.
 
-## Excel Skills Demonstrated
+## 📌 Excel Skills Demonstrated
 
 ### Data Preparation
 - Excel Tables
@@ -141,7 +140,7 @@ The main objectives of this project were:
 - Slicers
 - Conditional Formatting
 
-## Data Analysis
+## 📌 Data Analysis
 
 The dataset was analyzed using Pivot Tables to answer key business questions related to sales performance.
 
@@ -168,7 +167,7 @@ The dataset was analyzed using Pivot Tables to answer key business questions rel
 7. **How does product quantity differ by category?**
    - Compared the number of units sold across product categories and analyzed how it differs from revenue.
 
-## Dashboard
+## 📌 Dashboard
 
 An interactive dashboard was built in Microsoft Excel to provide a clear overview of sales performance and support business decision-making.
 
@@ -200,7 +199,7 @@ The dashboard allows users to explore sales data dynamically using slicers while
 
 The dashboard enables users to quickly identify sales trends, compare business performance across different dimensions, and interactively filter the results by product category, customer segment, and city.
 
-## Key Findings
+## 📌 Key Findings
 
 - Monthly revenue fluctuated throughout the year, with the highest revenue recorded in September and the lowest in January.
 - The **Tech** category generated the largest share of total revenue.
