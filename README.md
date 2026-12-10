@@ -1,213 +1,105 @@
- [English](README.md)| [Українська](README.uk.md) 
+ [Українська](README.uk.md) | [English](README.md)
 
 # Excel Sales Analysis Dashboard
 
+Microsoft Excel • Data Cleaning • Data Preparation • Lookup Functions • Pivot Tables • Data Analysis • Dashboard Development • Data Visualization
+
 ## 📌 Project Overview
 
-This project demonstrates how Microsoft Excel can be used to analyze sales data and build an interactive dashboard for business reporting.
+This project focuses on analyzing sales data using Microsoft Excel. It covers data preparation from multiple related tables, analysis of business metrics, and development of an interactive dashboard.
 
-The analysis combines data from multiple related tables using lookup functions, calculated fields, Pivot Tables, Pivot Charts, and interactive filters to answer key business questions.
+**Project Goal:** to prepare an analytical dataset, analyze sales performance, and present the results in an interactive dashboard for business reporting.
 
-The project simulates a typical sales reporting task performed by a Junior Data Analyst.
-
-## 📌 Dashboard Preview 
+## 📌 Dashboard Preview
 
 ![Dashboard](screenshots/dashboard.png)
 
 ## 📌 Dataset
 
-This project uses a synthetic sales dataset generated with AI for educational and portfolio purposes.
+The project uses an artificially generated sales dataset.
 
-The dataset was designed to simulate a relational sales database while allowing the focus to remain on Excel data preparation, analysis, and dashboard development rather than data collection.
+The dataset consists of three tables:
+- **Orders** — order details, dates, products, and sales managers.
+- **Customers** — customer names, cities, and segments.
+- **Products** — product names, categories, and prices.
 
-It consists of three related tables:
-### Orders
+**Dataset Size:**
+- Orders — 500 records.
+- Customers — 50 records.
+- Products — 30 records.
 
-| Column |
-|---------|
-| Order ID |
-| Order Date |
-| Customer ID |
-| Product ID |
-| Qty |
-| Sales Manager |
-
-### Customers
-
-| Column |
-|---------|
-| Customer ID |
-| Customer Name |
-| City |
-| Segment |
-
-### Products
-
-| Column |
-|---------|
-| Product ID |
-| Product Name |
-| Category |
-| Unit Price |
-
+Order period: January 3, 2025 – December 31, 2025.
 
 ## 📌 Data Model
-The tables are connected through Customer ID and Product ID, creating a simple relational data model similar to those commonly used in sales reporting systems.
-```
+
+The tables are linked through the Customer ID and Product ID fields, forming a simple relational data model.
+
+```text
 Customers
-▲
-│ Customer ID
-│
-Orders
-│
-│ Product ID
-▼
-Products
+    ▲
+    │ Customer ID
+    │
+  Orders
+    │
+    │ Product ID
+    ▼
+  Products
 ```
+
 ## 📌 Data Quality Checks
 
-Before starting the analysis, the dataset was validated to ensure consistency and correctness.
+Before analysis, data accuracy and consistency were checked:
 
-### Validation Results
-
-| Check | Result |
-|--------|--------|
-| Missing values | ✅ None |
-| Customer IDs are unique | ✅ Yes |
-| Product IDs are unique | ✅ Yes |
-| All Customer IDs exist in Customers | ✅ Yes |
-| All Product IDs exist in Products | ✅ Yes |
-| Order Date converted to Excel date format | ✅ Yes |
-| Order date range | ✅ 03 Jan 2025 – 31 Dec 2025 |
-
-### Dataset Size
-
-| Table | Records |
-|--------|--------:|
-| Orders | 500 |
-| Customers | 50 |
-| Products | 30 |
+- No missing values.
+- Customer ID and Product ID are unique in their respective lookup tables.
+- All Customer ID and Product ID values in the Orders table exist in the corresponding tables.
+- Order Date was converted to Excel date format.
 
 ## 📌 Data Preparation
 
-A single analysis table was created by enriching the **Orders** table with related information from the **Customers** and **Products** tables.
+A unified analytical table was created based on Orders, with additional information from the Customers and Products tables.
 
-The following steps were performed:
+Key operations:
+- **VLOOKUP** — retrieving customer names, cities, and segments.
+- **INDEX + MATCH** — retrieving product names, categories, and prices.
+- Calculating **Revenue** using the formula `Qty × Unit Price`.
 
-- Retrieved customer information (`Customer Name`, `City`, `Segment`) using **VLOOKUP**.
-- Retrieved product information (`Product Name`, `Category`, `Unit Price`) using **INDEX + MATCH**.
-- Calculated **Revenue** using the formula `Qty × Unit Price`.
-
-The resulting analysis table served as the data source for Pivot Tables, charts, and the interactive dashboard.
-
-## 📌 Project Goals
-
-The main objectives of this project were:
-
-- Prepare an analytical dataset from multiple related tables.
-- Analyze sales performance using Microsoft Excel.
-- Build an interactive dashboard for business reporting.
-
-## 📌 Excel Skills Demonstrated
-
-### Data Preparation
-- Excel Tables
-- Structured References
-- Data Validation
-- Working with Multiple Worksheets
-
-### Lookup Functions
-
-- VLOOKUP
-- INDEX + MATCH
-
-### Excel Functions
-
-- COUNTIF
-- COUNTA
-- IF
-- MIN
-- MAX
-
-### Data Analysis
-
-- Pivot Tables
-- Sorting
-- Top 10 Value Filters
-
-### Dashboard Components
-
-- Pivot Charts
-- KPI Cards
-- Slicers
-- Conditional Formatting
+The prepared table served as the data source for Pivot Tables, charts, and the dashboard.
 
 ## 📌 Data Analysis
 
-The dataset was analyzed using Pivot Tables to answer key business questions related to sales performance.
+Pivot Tables were used to analyze key aspects of sales:
 
-### Business Questions
+- Revenue trends throughout the year.
+- Revenue by product categories and individual products.
+- Revenue by cities and customer segments.
+- Sales manager performance.
+- Units sold by product category.
 
-1. **How did revenue change throughout the year?**
-   - Analyzed monthly revenue trends to identify periods of higher and lower sales.
+## 📌 Interactive Dashboard
 
-2. **Which product categories generate the most revenue?**
-   - Compared revenue across product categories to identify the strongest revenue drivers.
+An interactive dashboard was created in Microsoft Excel to provide an overview of sales performance and support business decision-making.
 
-3. **Which products generate the highest revenue?**
-   - Identified the Top 10 products contributing the most to total revenue.
+**Key Components:**
 
-4. **Which cities generate the highest revenue?**
-   - Compared revenue across different cities.
+- KPI Cards: Total Revenue, Total Orders, Total Quantity Sold, and Average Order Value.
+- Pivot Charts: revenue by month, category, city, customer segment, and sales manager, as well as the Top 10 products by revenue.
+- Interactive Slicers for filtering by product category, customer segment, and city.
 
-5. **Which customer segments generate the most revenue?**
-   - Compared revenue across customer segments to identify the highest-value sales groups.
+Changing the filters automatically updates the metrics and charts, allowing users to explore the data from different perspectives.
 
-6. **Which sales managers generate the most revenue?**
-   - Compared revenue generated by each sales manager.
+## 📌 Key Findings & Business Recommendations
 
-7. **How does product quantity differ by category?**
-   - Compared the number of units sold across product categories and analyzed how it differs from revenue.
+- **Sales Seasonality:** September recorded the highest revenue, while January had the lowest. These trends should be considered when planning inventory and marketing campaigns.
+- **Categories & Products:** The **Tech** category generated the highest revenue, while **Laptop** was the top-performing product by revenue. Maintaining their availability and exploring opportunities to expand the product range may be beneficial.
+- **Sales Geography:** **Kyiv** generated the highest revenue. Opportunities to increase sales in other cities could be explored.
+- **Customer Segments:** The **Regular** and **VIP** segments accounted for the largest share of revenue. Customer retention and loyalty initiatives could help maintain their contribution.
+- **Sales Manager Performance:** **Oleh** generated the highest revenue among sales managers. His approach could be analyzed and shared with the team to encourage knowledge exchange.
+- **Sales Structure:** **Accessories** had a higher sales volume than **Furniture**, but generated less revenue. Evaluating average product prices and opportunities to increase revenue in this category may be worthwhile.
 
-## 📌 Dashboard
+## 📌 Key Skills
 
-An interactive dashboard was built in Microsoft Excel to provide a clear overview of sales performance and support business decision-making.
-
-The dashboard allows users to explore sales data dynamically using slicers while KPI cards and Pivot Charts update automatically based on the selected filters.
-
-### Dashboard Features
-
-- Interactive Dashboard
-- KPI Cards
-- Pivot Charts
-- Slicers
-- Automatic chart updates based on slicer selections
-
-### KPI Cards
-
-- Total Revenue
-- Total Orders
-- Total Quantity Sold
-- Average Order Value
-
-### Charts
-
-- Revenue by Month
-- Revenue by Category
-- Revenue by City
-- Revenue by Customer Segment
-- Revenue by Sales Manager
-- Top Products by Revenue
-
-The dashboard enables users to quickly identify sales trends, compare business performance across different dimensions, and interactively filter the results by product category, customer segment, and city.
-
-## 📌 Key Findings
-
-- Monthly revenue fluctuated throughout the year, with the highest revenue recorded in September and the lowest in January.
-- The **Tech** category generated the largest share of total revenue.
-- **Laptop** was the highest-revenue product by a significant margin.
-- **Kyiv** generated the highest revenue among all cities.
-- **Regular** and **VIP** customer segments accounted for the majority of total revenue.
-- **Oleh** generated the highest revenue among all sales managers.
-- Comparing revenue with units sold revealed that **Accessories** sold more units than **Furniture** but generated less revenue, suggesting a lower average selling price.
-
+- **Data Preparation:** Excel Tables, structured references, Data Validation.
+- **Data Handling:** VLOOKUP, INDEX + MATCH, COUNTIF, COUNTA, IF, MIN, MAX.
+- **Analysis:** Pivot Tables, sorting, Top 10 Filters.
+- **Visualization:** Pivot Charts, KPI Cards, Slicers, Conditional Formatting.
