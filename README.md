@@ -14,6 +14,8 @@ This project focuses on analyzing sales data using Microsoft Excel. It covers da
 
 ![Dashboard](screenshots/dashboard.png)
 
+[Download Excel Workbook](https://github.com/NataliaGnitetska/excel-sales-analysis-dashboard/raw/refs/heads/main/Excel_Sales_Analysis_Dashboard.xlsx)
+
 ## 📌 Dataset
 
 The project uses an artificially generated sales dataset.
