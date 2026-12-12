@@ -11,10 +11,9 @@ This project focuses on analyzing sales data using Microsoft Excel. It covers da
 **Project Goal:** to prepare an analytical dataset, analyze sales performance, and present the results in an interactive dashboard for business reporting.
 
 ## 📌 Dashboard Preview
+[Download Excel Workbook](https://github.com/NataliaGnitetska/excel-sales-analysis-dashboard/raw/refs/heads/main/Excel_Sales_Analysis_Dashboard.xlsx)
 
 ![Dashboard](screenshots/dashboard.png)
-
-[Download Excel Workbook](https://github.com/NataliaGnitetska/excel-sales-analysis-dashboard/raw/refs/heads/main/Excel_Sales_Analysis_Dashboard.xlsx)
 
 ## 📌 Dataset
 
