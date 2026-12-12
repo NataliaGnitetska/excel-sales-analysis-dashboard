@@ -11,9 +11,9 @@ Microsoft Excel • Data Cleaning • Data Preparation • Lookup Functions • 
 
 ## 📌 Попередній перегляд дашборда
 
-![Dashboard](screenshots/dashboard.png)
-
 [Download Excel Workbook](https://github.com/NataliaGnitetska/excel-sales-analysis-dashboard/raw/refs/heads/main/Excel_Sales_Analysis_Dashboard.xlsx)
+
+![Dashboard](screenshots/dashboard.png)
 
 ## 📌 Дані
 
